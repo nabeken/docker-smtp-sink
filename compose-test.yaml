@@ -1,6 +1,6 @@
 services:
   rsync:
-    image: ghcr.io/nabeken/docker-volume-container-rsync:latest@sha256:d82d3ed6613e6c0d4f5ab96ae5ea29e41166750e252bea5679eed7837f0f1c6e
+    image: ghcr.io/nabeken/docker-volume-container-rsync:latest@sha256:0f02f3bd9faf6e3ea9c94b9da5a0fbdb181467431764ba225adc5f6827c5d6a5
     volumes:
       - vol:/docker
     ports:
